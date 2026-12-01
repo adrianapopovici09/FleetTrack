@@ -9,8 +9,8 @@
     <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.12" />
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
     <!-- Microsoft.Extensions.DependencyInjection.Abstractions: MIT licence (checked 2026-11-11, M02-T1) -->
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.12" />
-    <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.0" />
     <!-- Scalar.AspNetCore: MIT licence (checked 2026-11-11, M02-T1) -->
     <PackageVersion Include="Scalar.AspNetCore" Version="2.20.0" />
     <!-- Package versions for tests -->
